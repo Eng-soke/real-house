@@ -1,0 +1,405 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-Color : #0077b6;
+}
+
+.Header{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px 0;
+    align-items: center;
+}
+
+.list{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    font-size: medium;
+}
+
+.btn-1{
+    background-color: var(--primary-Color);
+    border: none;
+    padding: 2px 16px;
+    border-radius: 2px;
+}
+
+.icon-barse{
+    display: none;
+}
+
+.btn-1:hover{
+    background-color: gray;
+    color: black;
+    padding: 4px 20px;
+}
+
+.btn-2{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 2px 16px;
+    border-radius: 2px;
+}
+
+/* Hero */
+
+.Hero{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.image-House{
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+}
+
+.left-hero{
+    width: 420px;
+}
+
+.text-hero{
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+.btn-3{
+    background-color: var(--primary-Color);
+    border: none;
+    border-radius: 2px;
+    padding: 4px 32px;
+    color: white;
+    margin-top: 1rem;
+}
+
+/* Showcase */
+
+.Showcase{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 1rem;
+    align-items: center;
+}
+
+.leftbg{
+    border-radius: 2rem;
+}
+
+.text-showcase{
+    font-size: 40px;
+    line-height: 50px;
+    margin-bottom: 1rem;
+}
+
+.projectFlex{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.text-left{
+    margin-left: 52px;
+    margin-bottom: 1rem;
+}
+
+.parent-project{
+    position: relative;
+}
+.parent-left-side{
+    background-color: var(--primary-Color);
+    padding: 4px 40px;
+    color: white;
+    position: absolute;
+    border-radius: 20px;
+    bottom: -20px;
+    left: 36px;
+}
+
+.leftside{
+    border-radius: 20px;
+}
+
+
+/* Few Smile */
+
+.fesSmile{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 3rem;
+    align-items: center;
+}
+
+.text-smile{
+    width: 500px;
+    line-height: 2rem;
+}
+
+/* Real State */
+
+.realState{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.realHouse1{
+    width: 300px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.shadowbg{
+    width: 350px;
+    height: 300px;
+    padding: 4px 20px;
+    box-shadow: 0 0 4px gray;
+    border-radius: 20px;
+}
+.shadowFlex{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+.price1{
+    font-weight: bold;
+}
+
+.btn-4{
+    background-color: var(--primary-Color);
+    border: none;
+    padding: 1px 10px;
+    border-radius: 2px;
+}
+
+.realHouse2{
+    width: 300px;
+    height: 250px;
+    border-radius: 20px;
+
+}
+
+.shadowbg2{
+    width: 350px;
+    height: 300px;
+    padding: 6px 20px;
+    box-shadow: 0 0 4px gray;
+    border-radius: 20px;
+}
+.shadowFlex2{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.price2{
+    font-weight: bold;
+}
+
+.btn-5{
+    background-color: var(--primary-Color);
+    border: none;
+    border-radius: 2px;
+    padding: 1px 4px;
+    color: white;
+}
+
+.realStateFlex{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-self: center;
+    gap: 2rem;
+    margin-top: 10px;
+}
+
+/* Contact uc */
+
+
+.contact{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.input-form{
+    width: 300px;
+    height: 40px;
+
+    margin-top: 12px;
+}
+
+.textErea{
+    width: 603px;
+    height: 200px;
+    margin-top: 12px;
+}
+
+.btn-6{
+    background-color: var(--primary-Color);
+    padding: 2px 20px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+}
+
+
+/* Footer */
+
+.footer{
+    background-color: var(--primary-Color);
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    padding: 16px 0;
+    line-height: 24px;
+    position: relative;
+}
+
+.footerList{
+    list-style: none;
+}
+
+.footertext{
+    margin-top: 10px;
+}
+
+.what{
+   font-size: 3rem;
+}
+
+
+/* Responsive */
+
+@media (max-width: 480px){
+    .list{
+        display: none;
+    }
+
+    .btn-1{
+        display: none;
+    }
+    .btn-2{
+        display: none;
+    }
+
+    .icon-barse{
+        display: block;
+        font-size: 2rem;
+    }
+
+    .Hero{
+        display: flex;
+        flex-direction: column;
+    }
+    .text-hero{
+        font-size: 2rem;
+        font-weight: 500;
+        
+    }
+
+    .left-hero{
+        width: 400px;
+        padding-left: 10px;
+    }
+
+    .image-House{
+        width: 380px;
+        height: 380px;
+        margin-top: 1rem;
+    }
+
+    .Showcase{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-showcase{
+        line-height: 40px;
+        padding-left: 10px;
+    }
+
+    .show-pra{
+        padding-left: 10px;
+        margin-bottom: 1rem;
+    }
+
+    .projectFlex{
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+    }
+
+    .parent-project{
+        margin: 2rem 0px;
+    }
+
+    .fesSmile{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-smile{
+        width: 450px;
+        line-height: 24px;
+        padding-left: 2rem;
+        margin-top: 1rem;
+    }
+
+    .realStateFlex{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .shadowbg{
+        width: 420px;
+        height: 350px;
+    }
+
+    .realHouse1{
+        width: 350px;
+        height: 300px;
+    }
+    
+    .shadowbg2{
+        width: 420px;
+        height: 350px;
+    }
+
+    .realHouse2{
+        width: 350px;
+        height: 300px;
+    }
+
+    .contact{
+        display: flex;
+        flex-direction: column;
+      
+    }
+
+    .input-form{
+        width: 450px;
+        height: 40px;
+    }
+
+    .textErea{
+        width: 450px;
+    }
+
+    .form-Left{
+      margin: 1rem 1rem;
+    }
+
+    .footer{
+        display: flex;
+        flex-direction: column;
+        padding-left: 10px;
+        line-height: 32px;
+    }
+
+   
+}
